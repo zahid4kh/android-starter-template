@@ -1,5 +1,26 @@
-
 # Android Starter Project Template
+
+## Dependency Versions
+![agp](https://img.shields.io/badge/agp-8.13.2-blue)
+![kotlin](https://img.shields.io/badge/kotlin-2.2.21-blue)
+![koin](https://img.shields.io/badge/koin-4.1.1-blue)
+![coreKtx](https://img.shields.io/badge/coreKtx-1.17.0-blue)
+![junit](https://img.shields.io/badge/junit-4.13.2-blue)
+![junitVersion](https://img.shields.io/badge/junitVersion-1.3.0-blue)
+![espressoCore](https://img.shields.io/badge/espressoCore-3.7.0-blue)
+![lifecycleRuntimeKtx](https://img.shields.io/badge/lifecycleRuntimeKtx-2.10.0-blue)
+![activityCompose](https://img.shields.io/badge/activityCompose-1.12.2-blue)
+![composeBom](https://img.shields.io/badge/composeBom-2025.12.01-blue)
+![room](https://img.shields.io/badge/room-2.8.4-blue)
+![ksp](https://img.shields.io/badge/ksp-2.2.21--2.0.4-blue)
+![nav3Core](https://img.shields.io/badge/nav3Core-1.0.0--alpha07-blue)
+![nav3Lifecycle](https://img.shields.io/badge/nav3Lifecycle-1.0.0--alpha04-blue)
+![kotlinSerialization](https://img.shields.io/badge/kotlinSerialization-2.2.21-blue)
+![kotlinxSerializationCore](https://img.shields.io/badge/kotlinxSerializationCore-1.9.0-blue)
+![uiTextGoogleFonts](https://img.shields.io/badge/uiTextGoogleFonts-1.10.0-blue)
+![lifecycleProcess](https://img.shields.io/badge/lifecycleProcess-2.10.0-blue)
+![material3](https://img.shields.io/badge/material3-1.5.0--alpha11-blue)
+![coil3](https://img.shields.io/badge/coil3-3.3.0-blue)
 
 This project serves as a comprehensive starter template for modern Android applications, pre-configured with essential dependencies and UI setup to jumpstart your development. It's built with a Kotlin-first approach, leveraging Jetpack Compose for a declarative UI, Room for local data persistence, Koin for efficient dependency injection, and Navigation 3 for robust app navigation.
 
